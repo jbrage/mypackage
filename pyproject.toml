@@ -30,6 +30,7 @@ docs = [
 line-length = 88
 target-version = "py311"
 
+
 [tool.ruff.lint]
 select = ["E", "F", "W", "I"]
 ignore = []
