@@ -12,6 +12,7 @@ authors = [{name = "empa-course"}]
 dependencies = [
   "pre-commit",
   "pytest-xdist",
+  "ruff",
 ]
 
 [project.optional-dependencies]
@@ -24,3 +25,16 @@ docs = [
   "sphinx",
   "sphinx-rtd-theme",
 ]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+select = ["E", "F", "W", "I"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+docstring-code-format = true
+docstring-code-line-length = 88
