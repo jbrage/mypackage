@@ -15,10 +15,7 @@ class Laptop(Computer):
         self.battery_life = battery_life
 
     def __str__(self):
-        return (
-            super().__str__()
-            + f" This laptop has a battery life of {self.battery_life} hours."
-        )
+        return super().__str__() + f" This laptop has a battery life of {self.battery_life} hours."
 
 
 class PC(Computer):
@@ -27,9 +24,7 @@ class PC(Computer):
         self.expansion_slots = expansion_slots
 
     def __str__(self):
-        return (
-            super().__str__() + f" This PC has {self.expansion_slots} expansion slots."
-        )
+        return super().__str__() + f" This PC has {self.expansion_slots} expansion slots."
 
 
 pc = {"name": "pc_1", "price": 1500, "quantity": 1, "expansion_slots": 2}
