@@ -1,7 +1,3 @@
-from mypackage.utils import distance
-from mypackage import Point
-
-
 def test_something():
     # sleep(5)
     assert True
